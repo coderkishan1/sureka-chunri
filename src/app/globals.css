@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fdf7ec;
+  --color-cream-deep: #f6e9d2;
+  --color-ink: #2a1a12;
+  --color-ink-soft: #6b5443;
+  --color-saffron: #d97a1f;
+  --color-saffron-deep: #b45c0d;
+  --color-maroon: #6b1220;
+  --color-maroon-deep: #450912;
+  --color-gold: #c9a227;
+  --color-gold-soft: #ecd79b;
+  --color-leaf: #2f6b4f;
+  --color-rose: #b8432f;
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+    Georgia, "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  --shadow-soft: 0 18px 40px -26px rgba(69, 9, 18, 0.45);
+  --shadow-lift: 0 30px 60px -30px rgba(69, 9, 18, 0.5);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-gold) 55%, white);
+    color: var(--color-maroon-deep);
+  }
+}
+
+@utility mandala {
+  background-image:
+    radial-gradient(circle at 15% 18%, rgba(201, 162, 39, 0.22), transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(107, 18, 32, 0.14), transparent 42%),
+    radial-gradient(circle at 72% 88%, rgba(217, 122, 31, 0.16), transparent 46%);
+}
+
+@utility pattern-dots {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-maroon) 30%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 12px 12px;
+}
+
+@utility gold-rule {
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-gold) 80%, transparent),
+    transparent
+  );
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.6s ease-out both;
+}
+
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise,
+  .animate-marquee {
+    animation: none;
+  }
+}
