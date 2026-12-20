@@ -58,14 +58,14 @@ export default async function HomePage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/hero-puja.jpg.png"
-            alt="Puja essentials, chunri and brass items at Sureka Chunri"
-            className="h-full w-full object-cover opacity-45"
+            alt="Laddu Gopal with chunri and devotional puja essentials at Sureka Chunri"
+            className="h-full w-full object-cover object-center opacity-100"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-maroon-deep via-maroon-deep/85 to-maroon-deep/35" />
+          <div className="absolute inset-0 bg-gradient-to-r from-maroon-deep/95 via-maroon-deep/65 to-maroon-deep/10" />
         </div>
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
-          <div className="animate-rise">
+        <div className="relative mx-auto min-h-[600px] max-w-7xl px-4 py-16 sm:px-6 lg:flex lg:items-center lg:py-24">
+          <div className="animate-rise max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-maroon-deep/60 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-gold">
               🪔 Katihar, Bihar · Since the neighbourhood mandir
             </span>
@@ -117,31 +117,6 @@ export default async function HomePage() {
                 </dd>
               </div>
             </dl>
-          </div>
-
-          <div className="relative hidden lg:block">
-            <div className="overflow-hidden rounded-[2rem] border border-gold/30 shadow-lift">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/festive.jpg"
-                alt="Festive puja collection with diyas, marigold and chunri"
-                className="h-[420px] w-full object-cover"
-              />
-            </div>
-            <div className="absolute -bottom-6 -left-6 w-64 rounded-2xl border border-gold/40 bg-cream/95 p-4 shadow-lift backdrop-blur">
-              <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-saffron">
-                Festive collection
-              </p>
-              <p className="mt-1 font-display text-lg font-bold text-maroon-deep">
-                Diwali &amp; pooja season
-              </p>
-              <Link
-                href="/catalogue?collection=festive"
-                className="mt-2 inline-block text-xs font-bold text-maroon underline underline-offset-4"
-              >
-                Explore festive picks →
-              </Link>
-            </div>
           </div>
         </div>
 
@@ -514,4 +489,3 @@ export default async function HomePage() {
       </section>
     </div>
   );
-}
