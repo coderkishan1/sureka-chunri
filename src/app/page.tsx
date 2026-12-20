@@ -57,7 +57,7 @@ export default async function HomePage() {
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/hero.jpg"
+            src="/images/hero-puja.jpg.png"
             alt="Puja essentials, chunri and brass items at Sureka Chunri"
             className="h-full w-full object-cover opacity-45"
           />
